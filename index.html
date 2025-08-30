@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trinity Systems | Intelligent Business Management</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <div id="background-effects"></div>
+    <div id="navigation"></div>
+
+    <div class="content">
+      <div id="hero-section"></div>
+      <div id="systems-section"></div>
+      <div id="stats-section"></div>
+      <div id="cta-section"></div>
+    </div>
+
+    <div id="floating-elements"></div>
+
+    <script>
+      async function loadComponent(id, file) {
+       try {
+            const res = await fetch(file);
+            const html = await res.text();
+            document.getElementById(id).innerHTML = html;
+       } catch (error) {
+        console.log(error)
+       }
+      }
+
+    //   loadComponent("background-effects", "components/background-effects.html");
+      loadComponent("navigation", "components/navigation.html");
+      loadComponent("hero-section", "components/hero-section.html");
+      loadComponent("systems-section", "components/system-section.html");
+      loadComponent("cta-section", "components/cta.html");
+      loadComponent("floating-elements", "components/floating-elements.html");
+    </script>
+
+    <script src="scripts/main.js"></script>
+  </body>
+</html>

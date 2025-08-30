@@ -1,0 +1,222 @@
+<section class="section section-alt section-space" id="systems">
+    <div class="container">
+        <div class="section-header">
+            <h2>Three Systems. <span class="gradient-text">Total Control</span></h2>
+            <p>Each system solves a critical business challenge. Mix and match based on your needs.</p>
+        </div>
+
+        <div class="systems-grid">
+            <!-- Expense Manager -->
+            <div class="system-card" style="--card-color: #3b82f6; --card-color-dark: #2563eb;">
+                <div class="system-icon">
+                    💰
+                </div>
+                <h3>Trinity Expense Manager</h3>
+                <p>AI-powered financial planning that ensures you never run out of cash when it matters most.</p>
+                
+                <ul class="feature-list">
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>Predictive cash flow management</span>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>7 intelligent allocation rules</span>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>Emergency fund protection</span>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>Automatic priority reshuffling</span>
+                    </li>
+                </ul>
+
+                <div class="price-section">
+                    <div class="price-tier active">
+                        <span>Beta (10 days):</span>
+                        <span class="price">£200</span>
+                    </div>
+                    <div class="price-tier">
+                        <span>Early (3 months):</span>
+                        <span>£500</span>
+                    </div>
+                    <div class="price-tier">
+                        <span>Standard:</span>
+                        <span>£1,500</span>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;" onclick="purchase('expense')">
+                        Get Expense Manager - £200
+                    </button>
+                </div>
+            </div>
+
+            <!-- MCD System -->
+            <div class="system-card" style="--card-color: #8b5cf6; --card-color-dark: #7c3aed;">
+                <div class="system-icon">
+                    📈
+                </div>
+                <h3>MCD System</h3>
+                <p>Marketing Cost Displacement that automatically adjusts prices to maintain profitability.</p>
+                
+                <ul class="feature-list">
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>Real-time price optimization</span>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>Marketing spend integration</span>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>Automatic profit protection</span>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>Platform cost tracking</span>
+                    </li>
+                </ul>
+
+                <div class="price-section">
+                    <div class="price-tier active">
+                        <span>Beta (10 days):</span>
+                        <span class="price">£200</span>
+                    </div>
+                    <div class="price-tier">
+                        <span>Early (3 months):</span>
+                        <span>£500</span>
+                    </div>
+                    <div class="price-tier">
+                        <span>Standard:</span>
+                        <span>£1,500</span>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;" onclick="purchase('mcd')">
+                        Get MCD System - £200
+                    </button>
+                </div>
+            </div>
+
+            <!-- RCD System -->
+            <div class="system-card" style="--card-color: #ec4899; --card-color-dark: #db2777;">
+                <div class="system-icon">
+                    🎯
+                </div>
+                <h3>RCD System</h3>
+                <p>Returning Customer Discounts that create viral loyalty networks and reward repeat buyers.</p>
+                
+                <ul class="feature-list">
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>Automatic loyalty tracking</span>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>Viral referral networks</span>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>Personalized discount vectors</span>
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        <span>Lifetime value optimization</span>
+                    </li>
+                </ul>
+
+                <div class="price-section">
+                    <div class="price-tier active">
+                        <span>Beta (10 days):</span>
+                        <span class="price">£200</span>
+                    </div>
+                    <div class="price-tier">
+                        <span>Early (3 months):</span>
+                        <span>£500</span>
+                    </div>
+                    <div class="price-tier">
+                        <span>Standard:</span>
+                        <span>£1,500</span>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;" onclick="purchase('rcd')">
+                        Get RCD System - £200
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MCD-RCD Pairing Recommendation -->
+        <div class="pairing-box">
+            <h3>💡 Recommended Pairing: MCD + RCD</h3>
+            <p style="color: #cbd5e1; margin-bottom: 1.5rem;">
+                While MCD and RCD work independently, they create a self-balancing ecosystem when paired together. 
+                MCD raises prices to cover marketing costs, while RCD protects loyal customers from those increases.
+            </p>
+            <button class="btn btn-primary" onclick="purchase('mcd-rcd')">
+                Get MCD + RCD Bundle - £400 (Beta)
+            </button>
+        </div>
+
+        <!-- Complete Bundle -->
+        <div class="bundle-card" id="bundle">
+            <div class="bundle-badge">Maximum Value</div>
+            <h3 style="font-size: 2.5rem; margin-bottom: 1rem;">Complete Trinity System</h3>
+            <p style="font-size: 1.25rem; color: #94a3b8; margin-bottom: 2rem;">
+                All three systems working in perfect harmony
+            </p>
+            
+            <div class="bundle-systems">
+                <div class="bundle-system">
+                    <div style="font-size: 2rem;">💰</div>
+                    <div style="font-weight: 600; margin: 0.5rem 0;">Expense Manager</div>
+                    <div style="color: #64748b; font-size: 0.875rem;">Beta: £200</div>
+                </div>
+                <div class="bundle-system">
+                    <div style="font-size: 2rem;">📈</div>
+                    <div style="font-weight: 600; margin: 0.5rem 0;">MCD System</div>
+                    <div style="color: #64748b; font-size: 0.875rem;">Beta: £200</div>
+                </div>
+                <div class="bundle-system">
+                    <div style="font-size: 2rem;">🎯</div>
+                    <div style="font-weight: 600; margin: 0.5rem 0;">RCD System</div>
+                    <div style="color: #64748b; font-size: 0.875rem;">Beta: £200</div>
+                </div>
+            </div>
+
+            <div style="border-top: 1px solid rgba(255, 255, 255, 0.1); margin-top: 2rem; padding-top: 2rem;">
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 2rem;">
+                    <div>
+                        <div style="font-size: 2rem; font-weight: bold; color: #ef4444;">£600</div>
+                        <div style="color: #64748b; font-size: 0.875rem;">Beta Price</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 2rem; font-weight: bold; color: #f59e0b;">£1,500</div>
+                        <div style="color: #64748b; font-size: 0.875rem;">Early Adopter</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 2rem; font-weight: bold; color: #94a3b8;">£4,500</div>
+                        <div style="color: #64748b; font-size: 0.875rem;">Standard Price</div>
+                    </div>
+                </div>
+                
+                <button class="btn btn-warning" style="font-size: 1.125rem; padding: 1rem 3rem; animation: pulse 2s infinite;" onclick="purchase('bundle')">
+                    Get Complete System - £600 (Beta)
+                </button>
+                <div style="color: #ef4444; margin-top: 1rem; font-weight: 600;">
+                    Save £3,900 vs standard pricing!
+                </div>
+            </div>
+        </div>
+
+        <!-- Upgrade Banner -->
+        <div class="upgrade-banner">
+            <h3>🚀 Want Even More Power?</h3>
+            <p style="color: #cbd5e1; margin-bottom: 1.5rem;">
+                Upgrade to Trinity Plus and add the revolutionary GARO Genetic Algorithm Optimizer
+            </p>
+            <a href="#" class="btn btn-success" onclick="goToTrinityPlus()">
+                Explore Trinity Plus →
+            </a>
+        </div>
+    </div>
+</section>
